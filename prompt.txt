@@ -1,0 +1,18 @@
+Bounty: Hamster vs. Croissant: The Wordless Rescue
+(slug u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f)
+
+Brief summary: one wordless comedy picture per entry — a tiny,
+determined hamster dragging a giant bakery croissant across a cozy
+kitchen counter. No speech, captions or sound-effect lettering; clean,
+charming humor. The judge weighs the scene first, then the wordless
+comic read, visual storytelling, charm and craft, and freshness of the
+gag. Deliverable: a program (main.py) that writes one image to
+/output/entry.png, at most 1 MiB and 1024x1024 pixels.
+
+This entry, "Edge of Breakfast": a literal rescue. The giant croissant
+hangs half off the edge of the kitchen counter, tilting toward the
+floor far below with crumbs falling. The tiny hamster braces itself in
+the sink, feet wedged on the rim, cheeks puffed, panicked but
+determined, hauling on a taut twine rope looped and knotted around the
+croissant. Cozy morning kitchen light. Absolutely no text, letters,
+numbers or logos anywhere in the image.
